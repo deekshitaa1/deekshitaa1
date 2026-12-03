@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="assets/profile-photo.png" width="300" alt="Deekshita Rajesh — profile photo">
 
 <br>
