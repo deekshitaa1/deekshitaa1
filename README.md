@@ -26,115 +26,109 @@
 
 ---
 
-<div align="center">
+## About
 
-<img src="assets/01-whoami-3d.svg" width="100%" alt="Animated 3D SDE identity panel in blush pink, chocolate and wine red">
+I am a Computer Science and Engineering graduate focused on software development, backend engineering and problem-solving. I enjoy understanding how software works beneath the surface—from API design and database operations to storage, reliability and distributed systems.
 
-</div>
+My current engineering interests include:
+
+- Building backend services and REST APIs.
+- Designing and working with relational databases.
+- Understanding storage engines and distributed systems.
+- Strengthening data structures, algorithms and object-oriented design.
+- Writing maintainable code, testing changes and debugging systematically.
+
+I value practical implementation, clear engineering trade-offs and continuous learning.
+
+## Technical Skills
+
+| Area | Technologies and concepts |
+|---|---|
+| Programming | Python, Java, JavaScript, TypeScript, SQL |
+| Backend | FastAPI, Node.js, Express.js, REST APIs, Socket.IO |
+| Databases | PostgreSQL, Microsoft SQL Server, relational data modelling, indexing |
+| Frontend | React, HTML, CSS |
+| Engineering | Data Structures & Algorithms, OOP, testing, debugging, API design |
+| Tools and platforms | Git, GitHub, Docker, AWS, Linux |
+
+## Selected Projects
+
+### [ATLAS-X](https://github.com/deekshitaa1/ATLAS-X)
+**Python · Storage Engines · Database Internals · Distributed Systems**
+
+A research-oriented storage engine and distributed database project exploring how data is persisted, indexed, recovered and replicated.
+
+- Implemented write-ahead logging with record framing, checksums and recovery.
+- Explored key-value operations, hash indexing, B+ Trees and Bloom filters.
+- Implemented storage concepts including SSTables, LSM-style compaction and tombstones.
+- Explored MVCC, consistent hashing, replication, quorum logic and recovery.
+
+The persistent MVCC store and distributed in-memory components are separate implementations; the project is an engineering exploration, not a production database.
+
+### [CodeTogether](https://github.com/deekshitaa1/CodeTogether)
+**React · TypeScript · Node.js · Express · Socket.IO · PostgreSQL**
+
+A browser-based collaborative coding workspace for learning, teaching and pair programming.
+
+- Built collaborative coding rooms with Monaco Editor and Socket.IO updates.
+- Added room chat, participant permissions and classroom workflows.
+- Integrated Python execution through Pyodide and Java execution through an external compiler API.
+- Added PostgreSQL persistence for workspace data.
+
+[Live application](https://codetogether-2-v22l.onrender.com)
+
+### [OmniRAG](https://github.com/deekshitaa1/OmniRAG)
+**Python · FastAPI · PostgreSQL · SQLAlchemy · pgvector · Docker**
+
+A backend-first document knowledge platform under active development.
+
+- Built workspace and document ingestion endpoints.
+- Added document validation, SHA-256 duplicate detection and persistent storage.
+- Implemented PDF text extraction and configurable text chunking.
+- Prepared PostgreSQL data models for vector embeddings and future retrieval workflows.
+
+### [SQL Data Warehouse Project](https://github.com/deekshitaa1/sql-data-warehouse-project)
+**Microsoft SQL Server · T-SQL · ETL · Data Modelling**
+
+A SQL Server data warehouse project using a Bronze, Silver and Gold workflow for data ingestion, cleaning, validation and analytical modelling.
+
+### [AI Log Detective](https://github.com/deekshitaa1/ai-log-detective)
+**Python · FastAPI · Reliability Engineering**
+
+A structured payment-service environment designed to provide application failures and log evidence for incident investigation, root-cause analysis and controlled remediation workflows.
+
+### [DSA-The-Love](https://github.com/deekshitaa1/DSA-The-Love)
+**Python · Data Structures · Algorithms**
+
+My ongoing problem-solving repository, documenting implementations and learning across data structures, algorithms and complexity analysis.
+
+## Professional Development
+
+- Software development internship experience working with Python, backend modules, SQL and API-related tasks.
+- Data science internship experience involving Python, SQL and structured data processing.
+- Salesforce virtual internship experience with platform configuration, objects, reports and dashboards.
+- GitHub Developer Program Member.
+- Salesforce Trailblazer.
+
+## Current Focus
+
+- Improving problem-solving skills through consistent DSA practice.
+- Deepening backend, database and distributed-systems fundamentals.
+- Building and testing practical software projects.
+- Learning through open-source codebases and engineering documentation.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/deekshita-rajesh)
+- [Portfolio](https://deekshita-portfolio-one.vercel.app/)
+- [GitHub](https://github.com/deekshitaa1)
+- [LeetCode](https://leetcode.com/u/deekshiarajesh/)
+- [Salesforce Trailblazer](https://www.salesforce.com/trailblazer/hu49zn2l5m48aqwrh4)
 
 ---
 
 <div align="center">
 
-<img src="assets/02-snake-ladder-3d.svg" width="100%" alt="Animated 3D SDE snake and ladder board">
-
-<p><strong>🪜 CLIMB:</strong> DSA → OOP → DESIGN → BUILD → TEST → SHIP</p>
-<p><strong>🐍 SLIDE:</strong> NULL POINTERS · RACE CONDITIONS · "WORKS ON MY MACHINE" · FRIDAY DEPLOYS</p>
-<sub>Roll the dice. The bug rolls back.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="assets/03-skills-3d.svg" width="100%" alt="Animated 3D technical skill inventory">
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**PROGRAMMING**
-
-Python · TypeScript
-
-**COMPUTER SCIENCE**
-
-Data Structures & Algorithms · Algorithm Design · OOP · Object-Oriented Design · Problem Solving · Time & Space Complexity
-
-**SOFTWARE ENGINEERING**
-
-SDLC · Software Design · Design Patterns · Distributed Systems · RESTful APIs · Testing · Debugging · Code Quality
-
-</td>
-<td width="50%" valign="top">
-
-**BACKEND & DATABASES**
-
-Node.js · Express.js · FastAPI · PostgreSQL · SQL Server · SQL · Relational Database Design · Database Indexing
-
-**SYSTEMS & TOOLS**
-
-WebSockets · Socket.IO · Git · Docker · AWS
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-<img src="assets/04-workflow-3d.svg" width="100%" alt="Animated 3D software delivery pipeline">
-
-</div>
-
----
-
-<div align="center">
-
-<img src="assets/05-projects-3d.svg" width="100%" alt="Animated 3D software project arcade">
-
-</div>
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-**[CodeTogether](https://github.com/deekshitaa1/CodeTogether)**
-
-Real-time collaborative coding
-
-</td>
-<td width="33%" align="center">
-
-**[ATLAS-X](https://github.com/deekshitaa1/ATLAS-X)**
-
-Storage engine & systems research
-
-</td>
-<td width="33%" align="center">
-
-**[SQL Data Warehouse](https://github.com/deekshitaa1/sql-data-warehouse-project)**
-
-ETL & dimensional modelling
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-<img src="assets/06-engineering-principles-3d.svg" width="100%" alt="Animated 3D engineering principles shield">
-
-### BUILD WITH INTENT. TEST WITH EVIDENCE. SHIP WITH CONFIDENCE.
-
-[LINKEDIN](https://www.linkedin.com/in/deekshita-rajesh) · [GITHUB](https://github.com/deekshitaa1) · [PORTFOLIO](https://deekshita-portfolio-one.vercel.app/)
-
-<sub>01010011 01000100 01000101 · STILL DEBUGGING. STILL BUILDING.</sub>
+**Software is built through clear thinking, careful implementation and continuous improvement.**
 
 </div>
